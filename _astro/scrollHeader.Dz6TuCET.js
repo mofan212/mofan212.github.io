@@ -1,0 +1,1 @@
+function e(e){e.dataset.scrollState=`visible`}function t(t){if(t>=0)return 0;let n=document.querySelector(`[data-scroll-header]`);return n?(e(n),n.offsetHeight):0}export{e as n,t};
