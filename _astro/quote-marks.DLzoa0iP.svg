@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 74">
+  <path id="pair" d="M1 12Q1 4 8 1 4 5 4 8C10 7 5 17 1 12M8 11Q8 5 16 2 12 5 11 8C18 7 12 16 8 11"/>
+  <use href="#pair" transform="translate(2 19) rotate(10) scale(.94)" opacity=".9"/>
+  <use href="#pair" transform="translate(16 49) rotate(175) scale(.9)" opacity=".76"/>
+  <use href="#pair" transform="translate(0 57) rotate(-9) scale(.83)" opacity=".5"/>
+</svg>

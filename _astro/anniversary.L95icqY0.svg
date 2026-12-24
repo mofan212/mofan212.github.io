@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 88" fill="none" stroke="#704024" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="tie">
+      <path stroke="#e8b36b" stroke-width="2.6" d="m46 71 31 4"/>
+      <circle fill="#683020" cx="41" cy="59" r="2.8"/>
+      <path stroke="#ae3226" stroke-width="3.4" d="M6 63C13 68 28 67 41 59"/>
+    </g>
+  </defs>
+  <g transform="translate(-3)">
+    <path fill="#ffc659" d="M10 32 9 72C12 78 31 78 35 72V32Z"/>
+    <path stroke="none" fill="#e69935" d="M28 33v39l6-2V32Z"/>
+    <path stroke="#fff2a3" stroke-width="3" d="M15 38v15"/>
+    <path fill="#ffe89b" d="M9 33C7 27 36 25 36 32L36 46Q32 52 30 44L30 39Q29 34 25 38C21 44 17 34 14 39Q7 44 9 33Z"/>
+    <path stroke-width="2.8" d="m23 31-2-12"/>
+    <path fill="#ff8229" stroke="#c24a1c" d="M22 2C24 12 36 15 27 23 19 30 8 21 15 12Z"/>
+    <path fill="#ffe070" stroke="none" d="M22 12C24 16 29 22 22 24 16 24 17 20 22 12Z"/>
+    <path stroke="#ffb72d" stroke-width="2.6" d="m8 9-3-3m31 1 2-3"/>
+  </g>
+  <path fill="#fff0bd" d="M35 59 37 41 82 47Q87 47 86 52L82 77Q81 81 77 80L42 75Z"/>
+  <use href="#tie"/>
+  <g transform="translate(88)">
+    <!-- 烛沿一侧塌下，烛芯下方积了一小汪融蜡。 -->
+    <path fill="#f3c26c" d="M6 69 7 55Q7 49 13 52C17 54 23 52 26 49 30 45 33 49 32 55L33 69C40 70 42 78 33 80Q29 85 20 83C12 85 4 82 5 79Q-3 75 6 69Z"/>
+    <g stroke="none">
+      <path fill="#e19d49" d="M26 52 31 51 32 69Q35 71 37 72C32 76 21 77 15 73 28 71 28 64 26 52Z"/>
+      <path fill="#ffecac" d="M8 54Q9 52 13 54C18 56 24 53 28 49Q31 47 31 54C31 57 29 56 29 60Q27 64 25 59C24 55 22 55 19 57Q14 60 8 55Z"/>
+      <path fill="#92c8a1" d="M15 55Q20 55 26 52 22 57 15 55Z"/>
+    </g>
+    <g transform="translate(-3)">
+      <path stroke="#244843" stroke-width="2.8" d="m23 54-2-10"/>
+      <path fill="#32c9b0" stroke="#155461" d="M22 48C9 46 10 36 16 29Q15 35 20 35C27 28 13 23 26 13 22 26 39 30 30 43Q27 48 22 48Z"/>
+      <path fill="#ccffe0" stroke="none" d="M22 47C13 43 26 39 25 32Q32 43 22 47Z"/>
+      <path fill="#5ae5c4" stroke="#23797d" stroke-width="1.5" d="M11 24Q6 21 12 15 16 21 11 24Z"/>
+    </g>
+    <!-- 靠近火苗的纸角烧出缺口，绳孔和数字仍留在原位。 -->
+    <path fill="#fff0bd" d="M35 59 36 52Q40 53 41 49L45 47 44 45 50 43 82 47Q87 47 86 52L82 77Q81 81 77 80L42 75Z"/>
+    <g stroke="none">
+      <path fill="#bd743c" d="M36 52 41 49 44 45 50 43 55 44Q50 45 51 49L47 48Q46 53 42 52L41 55Q38 54 36 56Z"/>
+      <path fill="#422c24" d="M35 51Q39 52 40 48L44 46 43 44 49 42 52 43Q47 44 48 47L45 47Q44 51 41 50 40 53 35 54Z"/>
+      <!-- 余火贴着焦边，只在两处缺口微微冒尖。 -->
+      <path fill="#19bd8e" d="M35 51Q39 50 38 46Q40 47 40 48L43 46Q42 42 45 40Q44 44 50 42Q45 44 45 47L41 49Q40 53 35 51Z"/>
+      <path fill="#a0ffcf" d="M36 51Q39 51 40 48Q40 51 36 51ZM43 47Q44 44 47 44L45 46Z"/>
+    </g>
+    <use href="#tie"/>
+    <!-- 蜡泪淌过已经系好的红绳，汇入烛底的蜡油。 -->
+    <path stroke="none" fill="#ffecac" d="M8 54Q14 56 19 55C20 59 14 58 14 64 14 68 17 71 14 73 19 74 25 78 34 75 32 81 18 79 14 80 4 80 1 74 9 72 13 71 10 67 10 64 11 59 7 58 8 54Z"/>
+    <path stroke="#fff9d8" stroke-width="2.3" d="M11 55Q11 57 13 57M7 75Q8 77 11 77m13 1h4"/>
+  </g>
+</svg>

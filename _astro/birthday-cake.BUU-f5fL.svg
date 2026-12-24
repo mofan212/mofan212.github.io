@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 88" fill="none" stroke="#72362d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="candlelight" cy="22%" r="58%">
+      <stop stop-color="#b5f2dc"/>
+      <stop offset="1" stop-color="#f5fbf3"/>
+    </radialGradient>
+    <g id="strawberry">
+      <path stroke="#952539" d="M-8 0C-10-10 6-11 8-3 10 2 4 9 1 9-2 10-8 5-8 0Z"/>
+      <path fill="#83bc4a" stroke="#425e2b" stroke-width="1.6" d="M-1-7Q-5-12-9-9L-5-6-8-3-1-5 3-3 2-7 6-10Q2-11-1-7Z"/>
+      <path fill="none" stroke="#ffe8a1" stroke-width="1.8" d="m-4-1 .5 1M3-2v1M0 3l.4.8"/>
+    </g>
+    <g id="layers">
+      <path d="M9 47 10 70C12 82 77 82 80 70L81 47Z"/>
+      <path fill="currentColor" stroke="#a33547" stroke-width="1.6" d="M10 58Q41 68 80 58V66C68 73 23 75 10 66Z"/>
+      <path fill="#ce563f" stroke="none" opacity=".4" d="M68 52Q74 62 69 74L79 70 80 50Z"/>
+    </g>
+    <g id="cream">
+      <path d="M8 47C7 33 80 32 81 46L81 55Q80 62 75 58C74 54 69 55 68 59 67 65 60 64 59 59Q55 56 50 61C48 69 39 67 39 60Q36 57 33 60C31 65 24 65 23 59Q21 54 17 58C14 63 8 60 8 55Z"/>
+      <path fill="none" stroke="currentColor" stroke-width="2" d="M17 48C26 53 61 54 72 48"/>
+    </g>
+    <g id="berries">
+      <use href="#strawberry" transform="translate(12 44) rotate(-22) scale(.89)"/>
+      <use href="#strawberry" transform="translate(78 43) rotate(22) scale(.89)"/>
+    </g>
+    <g id="fire">
+      <path stroke="#72362d" stroke-width="2" d="M0 17v-5"/>
+      <path stroke-width="1.8" d="M0 1C-1 6-8 9-4 14-1 17 5 15 5 11 5 7 1 6 0 1Z"/>
+      <path fill="currentColor" stroke="none" d="M0 8Q-5 15 0 14 4 14 0 8Z"/>
+    </g>
+    <g id="flames">
+      <use href="#fire" transform="translate(23 2)"/>
+      <use href="#fire" transform="translate(46 1)"/>
+      <use href="#fire" transform="translate(67 2)"/>
+    </g>
+    <path id="two" d="M-8 24C-6 14 9 15 9 25 9 32-1 35-3 39H9V45H-9V41C-9 34 3 30 3 25 3 21-2 21-3 26Z"/>
+    <g id="digits">
+      <use href="#two" transform="translate(25 1) rotate(-3 0 45) scale(.92 1)"/>
+      <path fill="currentColor" d="M38 23 45 17H50V39H54V45H38V39H43V26L40 28Z"/>
+      <use href="#two" transform="translate(65 1) rotate(3 0 45) scale(.92 1)"/>
+    </g>
+  </defs>
+  <use href="#layers" fill="#ffda92" color="#f76b87"/>
+  <use href="#cream" fill="#fff6dc" color="#ebb674"/>
+  <use href="#berries" fill="#fa4153"/>
+  <use href="#flames" fill="#ffb51e" stroke="#c55416" color="#fff097"/>
+  <use href="#digits" fill="#ff6473" color="#43d4bc"/>
+  <g transform="translate(88)">
+    <use href="#layers" fill="#bc5050" color="#90243d"/>
+    <use href="#cream" fill="url(#candlelight)" color="#90c8b3"/>
+    <use href="#berries" fill="#c92e44"/>
+    <!-- 只沿三根蜡烛的中线 x=45 镜像，草莓仍在原处。 -->
+    <g transform="translate(90) scale(-1 1)">
+      <use href="#flames" fill="#38dfa9" stroke="#166457" color="#d7fff2"/>
+      <use href="#digits" fill="#b82e46" color="#b82e46" stroke="#581d2a"/>
+    </g>
+  </g>
+</svg>

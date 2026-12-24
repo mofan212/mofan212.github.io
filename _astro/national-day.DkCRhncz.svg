@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 60" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <path id="spark" d="M0-5Q.8-.9 4.4 0 1 .6 0 5-.7.9-4.4 0-1-.7 0-5Z"/>
+    <radialGradient id="red" r=".54">
+      <stop offset=".35" stop-color="#ff7432"/>
+      <stop offset=".72" stop-color="#fb4329"/>
+      <stop offset="1" stop-color="#e92b2c"/>
+    </radialGradient>
+    <radialGradient id="gold" r=".54">
+      <stop offset=".35" stop-color="#ffca32"/>
+      <stop offset="1" stop-color="#ef8611"/>
+    </radialGradient>
+    <linearGradient id="star" x2=".45" y2="1">
+      <stop stop-color="#ffb51c"/>
+      <stop offset=".35" stop-color="#fff194"/>
+      <stop offset=".56" stop-color="#ffd239"/>
+      <stop offset="1" stop-color="#f39810"/>
+    </linearGradient>
+  </defs>
+  <!-- 中间一格的红金烟花也用于中秋与国庆同日。 -->
+  <g transform="translate(90 28)">
+    <g stroke="url(#red)" stroke-width="3.2">
+      <path d="M-1-10q-.7-6-3.4-9.1M4.6-9.4q3.7-7.9 9.2-8.7M9.2-5q7-3.2 12.6-.2M10.1.8q8.2.8 10.6 8M7.4 6.2q6.1 5.5 5 11.5M2 9.8q1.3 6.1-.6 10.8M-4.1 9.2q-4.4 6-5 9.5M-9 4.7q-8.5 1.3-10.9 8.4M-10.3-1.2q-6.4-2.3-10.9.4M-6.8-7.2q-4.7-6.6-11.2-5.5"/>
+    </g>
+    <path stroke="url(#gold)" stroke-width="2.6" d="M-5-10.8q-1.3-3.8-5-6.5M2.2-12l1.4-6.8M10.9-9.4q3-2.5 6-2.8M13 5.6q3.4 2.2 3.8 5.4M6.6 11.8l1.7 6.8M-12 10l-3.1 6M-11-5.3q-3.4-1.7-6.2-1.2"/>
+    <path fill="url(#star)" stroke="#ce6819" stroke-width="1.1" d="M0-7.5 2.5-2.8 7.4-2 3.8 1.8 4.7 7 0 4.5-4.7 7-3.8 1.8-7.4-2-2.5-2.8Z"/>
+    <g fill="#e62f25">
+      <circle cx="5.2" cy="-23.2" r="1.8"/>
+      <circle cx="-14.5" cy="-18.5" r="1.7"/>
+      <circle cx="-22.6" cy="4.3" r="1.8"/>
+      <circle cx="16.5" cy="16.1" r="1.6"/>
+      <circle cx="-3.6" cy="20.5" r="1.5"/>
+    </g>
+    <g fill="#ffbe20" stroke="#e87d12" stroke-width=".9">
+      <use href="#spark" x="22.4" y="-14.5"/>
+      <use href="#spark" x="-24" y="-8.3"/>
+      <use href="#spark" x="-13.2" y="22"/>
+      <circle cx="24.2" cy="1.6" r="1.4"/>
+      <circle cx="7.2" cy="23.3" r="1.2"/>
+    </g>
+  </g>
+  <!-- 左侧的金色烟花。 -->
+  <g transform="translate(34 35)" stroke="#ed9011" stroke-width="2.8">
+    <path stroke="url(#gold)" d="M0-5.7q.3-5.3-1.4-7.5M4.3-4.6q3.8-5.6 8.5-4.8M6.7-.3q6.1-1.3 8.6 2.5M5 4.1q4.4 3.2 4.8 8M.1 6q0 3.8-1.5 6.3M-4.9 4.1q-4.5 2.5-6 6.9M-6.3-.5q-5.8-1.2-8.7 2.3M-4.6-5.2q-2.6-4.4-6.8-4.2"/>
+    <use href="#spark" fill="#ffcb29" stroke-width="1.3"/>
+    <path stroke="#ffb810" d="m-15-4 1-.1M5-13.3l.5-1.3M-6 11.7l-.5 1.2M13.4-4h1.2"/>
+    <use href="#spark" x="-16.5" y="-12.7" fill="#fd5141" stroke="none"/>
+    <circle cx="15" cy="8" r="1.6" fill="#fa4a2b" stroke="none"/>
+  </g>
+  <!-- 右侧的红色烟花。 -->
+  <g transform="translate(145 38)" stroke="url(#red)" stroke-width="2.8">
+    <path d="M-2.8-5.6q-2-4.2-5.7-5.5M2-6q.8-5.7 4.8-7.7M5.6-3.4q4.7-3.6 9.1-1M6.1 1.4q5.1 1.2 6.6 5.1M2.8 5.4q1.9 3.8 1.8 8.1M-2.7 5.4q-3.6 4-4.4 8.8M-6 1.9q-5.3.1-8.2 5M-5.8-3.1q-4.1-3.5-8.1-2.6"/>
+    <circle r="2.7" fill="#ffca34" stroke="#e1741a" stroke-width="1.2"/>
+    <circle cx="-1.4" cy="-14.6" r="1.8" fill="#ee352b" stroke="none"/>
+    <path stroke="#ffa51e" d="m12-11 .8-.6M-14 .3l1-.5M-1 10.6l-.4 2.3M-13 12.4l.5-.6"/>
+    <use href="#spark" x="15.3" y="12" fill="#ffbd27" stroke="#ef8617" stroke-width=".9"/>
+  </g>
+</svg>

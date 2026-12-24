@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 0 40 74" fill="none" stroke="#76212a" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <radialGradient id="paper" cy="53%" r="54%">
+      <stop stop-color="#ffb444"/>
+      <stop offset=".33" stop-color="#ff7127"/>
+      <stop offset=".62" stop-color="#f93422"/>
+      <stop offset=".86" stop-color="#d61927"/>
+      <stop offset="1" stop-color="#9e1526"/>
+    </radialGradient>
+    <linearGradient id="gold">
+      <stop stop-color="#d96718"/>
+      <stop offset=".28" stop-color="#ffbf3e"/>
+      <stop offset=".43" stop-color="#fff2a0"/>
+      <stop offset=".68" stop-color="#ffbf36"/>
+      <stop offset="1" stop-color="#d76612"/>
+    </linearGradient>
+    <linearGradient id="ribs" x2="0" y2="1">
+      <stop stop-color="#ff9923"/>
+      <stop offset=".48" stop-color="#ffe178"/>
+      <stop offset="1" stop-color="#ff9923"/>
+    </linearGradient>
+    <path id="frame" d="M5.2 25.1C-3.4 30.3-3.5 44.8 5.2 49.8M9.7 24.7C5 30 5 45.1 9.7 50.3M14.3 24.7C19 30 19 45.1 14.3 50.3M18.8 25.1C27.4 30.3 27.5 44.8 18.8 49.8"/>
+  </defs>
+  <path stroke="#99202b" stroke-width="2.3" d="M7.5 10.5Q11.8 18 12 24M12 51v7"/>
+  <path stroke="#ff5940" stroke-width="1.05" d="M7.5 10.5Q9.7 14.5 10.5 18"/>
+  <!-- 金穗的几束丝线在末端稍稍散开。 -->
+  <path fill="url(#gold)" stroke-width="1.15" d="M9.9 59C9.8 63.8 9.1 67.8 6.6 71.1L9 71.9 10.4 69.1 10.1 72.5 13.6 72.9 13.4 69 14.9 72.4 17.3 71.5 16 68.6 17.9 70.8 19.1 69.8C15.5 66.3 14.5 62.9 14.1 59Z"/>
+  <path stroke="#d46918" stroke-width=".85" d="M11.1 61Q11.2 65 10.1 68.9M13.2 61Q13.3 66.7 15.8 70.8"/>
+  <path stroke="#fff3a2" stroke-width=".9" d="M12 63.4Q12.4 68.3 11.8 71"/>
+  <circle cx="12" cy="56.6" r="2.35" fill="#ef3222" stroke-width="1.1"/>
+  <path stroke="#ffae48" d="M11.2 56.2l.5-.5"/>
+  <rect x="9.1" y="58.3" width="5.8" height="2.5" rx="1" fill="url(#gold)" stroke-width="1"/>
+  <!-- 灯身边缘收暗，灯骨两侧留一道细影。 -->
+  <path fill="url(#paper)" d="M12 23.5C22.8 23.5 29.8 28.5 29.8 37.4 29.8 46.1 22.7 51.5 12 51.5S-5.8 46.1-5.8 37.4C-5.8 28.5 1.2 23.5 12 23.5Z"/>
+  <use href="#frame" stroke="#a1171e" stroke-width="2.2" opacity=".36"/>
+  <use href="#frame" stroke="url(#ribs)" stroke-width="1.04"/>
+  <path fill="url(#gold)" d="M4.3 25.1v-3.5q7.7-2.1 15.4 0v3.5q-7.7-1.2-15.4 0ZM4.3 49.8q7.7 1.4 15.4 0v3.3q-7.7 2-15.4 0Z"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 56" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="candlelight" cy="56%" r="62%">
+      <stop offset=".2" stop-color="#fffde0"/>
+      <stop offset=".7" stop-color="#ffed69"/>
+      <stop offset="1" stop-color="#ffac21"/>
+    </radialGradient>
+  </defs>
+  <g stroke="#592b23" stroke-width="2.1">
+    <path fill="#839e39" d="M20 17Q25 10 21 5L28 3Q32 10 25 18Z"/>
+    <path fill="#f67a19" d="M23 13C18 11 14 13 11 16 2 16 0 30 4 39 6 44 10 47 15 46Q23 51 31 47C40 47 46 39 45 28 45 21 42 16 37 15Q31 10 23 13Z"/>
+  </g>
+  <path fill="#ffab21" d="M11 33Q8 16 22 14C32 11 37 21 36 33Q34 44 23 46 13 45 11 33Z"/>
+  <path fill="#ce4312" d="M4 32C8 41 13 42 18 44Q24 47 30 44C39 40 42 34 44 26Q45 46 30 46 22 50 15 45 6 46 4 32Z"/>
+  <path fill="none" stroke="#d15a14" stroke-width="1.6" d="M18 14Q11 17 10 28M29 13Q36 16 37 26M20 45Q16 42 16 40M30 45Q34 41 34 38"/>
+  <path fill="none" stroke="#ffde6c" stroke-width="2.5" d="M15 21Q17 17 21 17M7 24l-1 4"/>
+  <g fill="url(#candlelight)" stroke="#742811" stroke-width="1.8">
+    <path d="M9 29 14 20 21 29Q14 32 9 29Z"/>
+    <path d="M27 28 35 19 39 28Q32 31 27 28Z"/>
+    <path d="M8 32Q13 35 17 34L18 37 22 37 22 35 30 34 31 36 35 34 35 32 40 30Q36 39 28 41L27 38 23 39 23 42Q13 42 8 32Z"/>
+  </g>
+</svg>

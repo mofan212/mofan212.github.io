@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 48" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- 滚筒的绒面还蘸着橙漆。 -->
+  <g transform="rotate(-11 16 12)">
+    <path d="M26 12h5.6q2 0 2 2v2.4q0 1.9-1.8 1.9t-1.8 1.9v1.3" stroke="#463d3a" stroke-width="2.8"/>
+    <path d="M26 11.8h5.6q2 0 2 2v2.4q0 1.9-1.8 1.9t-1.8 1.9v1.3" stroke="#c1d3db" stroke-width="1.2"/>
+    <g stroke="#873d1c" stroke-width="1.3">
+      <path fill="#ff922c" d="M6.1 7.5Q3.7 7.7 3.6 12q.1 4.6 2.6 4.7l18.8-.2c3.9 0 4.1-9.2.1-9.3Z"/>
+      <path fill="#e36b16" stroke="none" d="M5.8 14Q12 15 16 14.3l9-.4.4 1.9-19.1.2Z"/>
+      <ellipse cx="5.9" cy="12.1" rx="2.2" ry="4.4" fill="#ffbe51"/>
+      <path stroke="#fff0a7" stroke-width="1.6" d="m9.6 9.8 9-.2m3.3-.1h1.2"/>
+    </g>
+    <g transform="translate(30 20.5) rotate(90)" stroke="#273f48" stroke-width="1.25">
+      <path fill="#40bcb3" d="M0-2.2q1.8.4 3.6 0L13.3-3c4.4-.4 4.4 6.3.1 6L4 2.3q-1.9-.3-4-.1Z"/>
+      <path stroke="#127881" d="M4 1.2q10.7 1.5 11-.4"/>
+      <path stroke="#c1fff0" d="m4.2-1.1 9.1-.6"/>
+    </g>
+  </g>
+  <!-- 桶沿的漆往下淌，提梁垂在桶侧。 -->
+  <g transform="translate(6 0)" stroke="#353947" stroke-width="1.35">
+    <path fill="#6bbdbd" d="m35.5 27.8 1.2 14.1c.5 5 18.5 5 18.9-.2l1.1-14Z"/>
+    <path fill="#34838e" stroke="none" d="M51.2 31q1.1 11.7-6.4 13.8 9.6.1 10.2-3.4l.8-12Z"/>
+    <path stroke="#bef5e3" stroke-width="2" d="m38.9 32 .5 7.9"/>
+    <path fill="#c9dbe1" d="M36.6 40.1c2.4 3.7 16.4 3.9 19.2-.2l-.2 2c-1.2 4.6-17.9 5.1-18.9.1Z"/>
+    <path d="M49.8 34c0 12.5 10.8 9.1 8-1.1l-1.3-2.4" stroke-width="2.4"/>
+    <path d="M49.8 33.8c0 12.3 10.8 8.9 8-1" stroke="#d8e3e8" stroke-width="1"/>
+    <circle cx="49.8" cy="34" r="1.4" fill="#f6f6ee"/>
+    <ellipse cx="46.1" cy="27.8" rx="10.9" ry="3.7" fill="#e6f1f2"/>
+    <path fill="#ff8e22" stroke="#8b431d" stroke-width="1.1" d="M36.6 28.3c2-3.1 17-3.2 19 .1-.3 1.3-2 1.3-2.4 3.3-.4 2-2.5 1.8-2.9.4-.4-1.2-1.2-1-2.2-.8-2.8.6-.1 7.3-3.9 7.2s-.6-7.5-3.6-7.3c-1.7.1-.2 2.5-2 2.4-2.2-.2-.7-3.4-2-5.3Z"/>
+    <path stroke="#fff1aa" stroke-width="1.35" d="M40.6 28.2q2.7-.8 7.5-.6m-4.7 5.3v2"/>
+  </g>
+  <path fill="#e36b16" d="M22.6 34.5c4 3 .1 8.2 3.4 8.2 3.7 0-.1-5.5 3.1-9q-3 3.3-6.5.8Z"/>
+  <path stroke="#ffce74" stroke-width=".9" d="M25.4 39.6V41"/>
+</svg>
