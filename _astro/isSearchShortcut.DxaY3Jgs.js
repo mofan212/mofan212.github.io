@@ -1,1 +1,0 @@
-function e(e){if(e.key.toLowerCase()===`k`)return e.ctrlKey||e.metaKey;if(e.key!==`/`||e.ctrlKey||e.metaKey||e.altKey)return!1;let t=e.target;return!(t instanceof HTMLElement&&(t.isContentEditable||t.matches(`input, textarea, select`)))}export{e as t};
