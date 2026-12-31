@@ -1,0 +1,461 @@
+<!DOCTYPE html><html lang="zh-CN" data-pagefind-ignore><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light"><meta name="robots" content="noindex, nofollow"><meta name="referrer" content="no-referrer-when-downgrade"><title>Mofan</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><!-- 复用主站的 WenKai CDN 配置，避免与 src/data/fonts.ts 漂移 --><link rel="stylesheet" href="https://fastly.jsdelivr.net/npm/lxgw-wenkai-screen-web/lxgwwenkaiscreen/result.css"><style>@font-face {
+  font-family: "Permanent Marker";
+  src: url("/fonts/permanent-marker-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "IM Fell English";
+  src: url("/fonts/fell.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sue Ellen Francisco";
+  src: url("/fonts/sue-ellen-francisco-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+
+  /* 1934 年浅色棉浆纸与墨色 */
+  --paper-full: #ece6d9;
+  --desk-bg: #d9d1c2;
+  --ink-main: #2a3531; /* 馆员 E. H. 的深灰绿墨水 */
+  --ink-muted: #525c57; /* 次级文本、标题分隔、落款日期 */
+  --ink-fourth: #484b4a; /* 第四种笔迹：近乎无光的暗灰 */
+  --selection-bg: rgba(42, 53, 49, 0.15);
+
+  /* 48rem 单栏手稿版心，标题、正文与落款共用同一条轴线。 */
+  --reading-width: 48rem;
+  --gutter: 1rem;
+
+  /* 字体栈 */
+  --font-zh:
+    "LXGW WenKai Screen", "Kaiti SC", "STKaiti", "Songti SC", Georgia, serif;
+  --font-eh: "IM Fell English", Georgia, "Times New Roman", serif;
+  --font-a18: "Sue Ellen Francisco", cursive;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  background-color: var(--desk-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--ink-main);
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  margin: 0;
+  background-color: var(--desk-bg);
+  color: var(--ink-main);
+  font-family: var(--font-zh);
+  font-size: 17px;
+  line-height: 2;
+}
+
+/* 宽屏为低反差独立散页，正文列宽仍保持 48rem。 */
+.manuscript-sheet {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 60rem;
+  min-height: 100vh;
+  margin-inline: auto;
+  padding: 1.5rem var(--gutter) 140px;
+  background-color: var(--paper-full);
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(98, 78, 52, 0.048) 0%,
+      transparent 9%,
+      transparent 91%,
+      rgba(98, 78, 52, 0.048) 100%
+    ),
+    url("/images/212/cotton-paper.webp");
+  background-repeat: no-repeat, repeat;
+  background-size:
+    100% 100%,
+    512px 512px;
+  background-position:
+    0 0,
+    0 0;
+  background-attachment: scroll;
+  background-blend-mode: normal, overlay;
+  border-inline: 1px solid rgba(98, 78, 52, 0.14);
+  box-shadow: 0 0 28px rgba(68, 54, 36, 0.08);
+}
+
+.manuscript-inner {
+  width: 100%;
+  max-width: var(--reading-width);
+  margin-inline: auto;
+}
+
+/* 窄屏无缝满铺，回弹时也不露出桌底色。 */
+@media (max-width: 60rem) {
+  html,
+  body {
+    background-color: var(--paper-full);
+  }
+
+  .manuscript-sheet {
+    border-inline: 0;
+    box-shadow: none;
+  }
+}
+
+/* 顶部极简出口：沿用主站导航左上的 Mofan，但不带节日装扮或动画。 */
+.site-exit {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 72px;
+}
+
+.site-exit a {
+  display: inline-block;
+  padding: 0;
+  color: var(--ink-main);
+  font-family: "Permanent Marker", var(--font-zh);
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 2rem;
+  letter-spacing: normal;
+  text-decoration: none;
+  white-space: nowrap;
+  opacity: 0.6;
+  transition: opacity 180ms ease;
+}
+
+.site-exit a:hover,
+.site-exit a:focus-visible {
+  opacity: 0.95;
+}
+
+/* 主标题 */
+.doc-header {
+  margin-bottom: 44px;
+}
+
+.doc-title {
+  margin: 0 0 24px;
+  color: var(--ink-main);
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: 0.04em;
+}
+
+.fading-rule {
+  height: 1px;
+  margin: 0;
+  border: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(42, 53, 49, 0.22) 0%,
+    rgba(42, 53, 49, 0.14) 55%,
+    rgba(42, 53, 49, 0) 100%
+  );
+}
+
+/* 正文段落 */
+.doc-body p {
+  margin: 0 0 1.35em;
+  text-align: justify;
+  text-justify: inter-ideograph;
+}
+
+/* Markdown `---` / `<hr>`：居中的幕间分隔 */
+.doc-body hr {
+  display: block;
+  height: auto;
+  margin: 52px 0;
+  padding: 0 0 0 0.9em;
+  border: 0;
+  background: none;
+  overflow: visible;
+  color: var(--ink-muted);
+  font-family: var(--font-eh);
+  font-size: 15px;
+  font-style: normal;
+  line-height: 1.5;
+  letter-spacing: 0.9em;
+  text-align: center;
+  opacity: 0.48;
+  user-select: none;
+}
+
+.doc-body hr::after {
+  content: "* * *";
+}
+
+/* Markdown `> ...` / `<blockquote>`：第四种笔迹独立行 */
+.doc-body blockquote,
+.doc-body .fourth-hand {
+  margin: 28px 0 30px;
+  padding: 0 0 0 1.6em;
+  border: 0;
+  background: none;
+  color: var(--ink-fourth);
+  font-family: var(--font-a18);
+  font-size: 23px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.55;
+  letter-spacing: 0.035em;
+  text-align: left;
+  opacity: 0.86;
+  transform: rotate(-0.3deg);
+  transform-origin: left center;
+  quotes: none;
+}
+
+.doc-body blockquote::before,
+.doc-body blockquote::after {
+  content: none;
+}
+
+.doc-body blockquote p {
+  margin: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  text-align: left;
+  text-justify: auto;
+}
+
+/* 行内馆员西文：<em> 映射为斜体 IM Fell English */
+.doc-body em {
+  padding: 0 0.12em;
+  font-family: var(--font-eh);
+  font-size: 1.03em;
+  font-style: italic;
+  letter-spacing: 0.015em;
+}
+
+/* 行内馆藏编号 / 旧纸签：反引号重置为无底色的正体 IM Fell English */
+.doc-body code {
+  padding: 0 0.12em;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font-family: var(--font-eh);
+  font-size: 1.03em;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  white-space: normal;
+}
+
+/* 兼容旧正文中的 <span class="eh-latin"> 写法 */
+.eh-latin {
+  padding: 0 0.12em;
+  font-family: var(--font-eh);
+  font-size: 1.03em;
+  letter-spacing: 0.015em;
+}
+
+.eh-latin.italic {
+  font-style: italic;
+}
+
+/* 右对齐落款 */
+.doc-signoff {
+  margin-top: 52px;
+  color: var(--ink-muted);
+  font-size: 16px;
+  line-height: 1.85;
+  text-align: right;
+}
+
+.doc-signoff .sig-name {
+  color: var(--ink-main);
+  font-family: var(--font-eh);
+  font-size: 18px;
+  letter-spacing: 0.08em;
+}
+
+/* 落款与文末门印之间的呼吸区 */
+.sigil-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 84px;
+}
+
+.sigil-divider {
+  width: 100%;
+  height: 1px;
+  margin: 0 0 72px;
+  border: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(42, 53, 49, 0) 0%,
+    rgba(42, 53, 49, 0.16) 50%,
+    rgba(42, 53, 49, 0) 100%
+  );
+}
+
+/* 门印无框直接融纸 */
+.sigil-img {
+  display: block;
+  width: 190px;
+  height: auto;
+  mix-blend-mode: multiply;
+  opacity: 0.24;
+  filter: sepia(0.38) contrast(0.92);
+  user-select: none;
+  pointer-events: none;
+}
+
+@media (max-width: 639.98px) {
+  .manuscript-sheet {
+    padding-top: 1rem;
+  }
+
+  .site-exit a {
+    padding-block: 4px;
+    font-size: 1.5rem;
+  }
+}
+
+/* 移动端适配（参考 390px 窄屏） */
+@media (max-width: 768px) {
+  :root {
+    --gutter: 1.25rem;
+  }
+
+  body {
+    font-size: 16px;
+    line-height: 1.92;
+  }
+
+  .manuscript-sheet {
+    padding-bottom: 110px;
+  }
+
+  .site-exit {
+    margin-bottom: 52px;
+  }
+
+  .doc-title {
+    font-size: 21px;
+  }
+
+  .doc-body p {
+    text-align: left;
+    overflow-wrap: break-word;
+  }
+
+  .doc-body blockquote,
+  .doc-body .fourth-hand {
+    padding-left: 1em;
+    font-size: 20px;
+  }
+
+  .doc-signoff {
+    font-size: 15px;
+  }
+
+  .doc-signoff .sig-name {
+    font-size: 17px;
+  }
+
+  .sigil-section {
+    margin-top: 64px;
+  }
+
+  .sigil-img {
+    width: 168px;
+  }
+}
+
+/* 未提交正文时只保留 Mofan 与居中的门印。 */
+.manuscript-sheet--empty {
+  display: flex;
+  flex-direction: column;
+  padding-block: 1.5rem;
+}
+
+.manuscript-inner--empty {
+  display: grid;
+  flex: 1;
+}
+
+.manuscript-inner--empty > * {
+  grid-area: 1 / 1;
+}
+
+.manuscript-inner--empty .site-exit {
+  position: relative;
+  z-index: 1;
+  align-self: start;
+  justify-self: start;
+  margin-bottom: 0;
+}
+
+.sigil-only {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: stretch;
+  pointer-events: none;
+}
+
+@media (max-width: 639.98px) {
+  .manuscript-sheet--empty {
+    padding-block: 1rem;
+  }
+}
+</style></head><body data-pagefind-ignore><main class="manuscript-sheet manuscript-sheet--empty"><div class="manuscript-inner manuscript-inner--empty"><!-- 顶部唯一出口：仅站点标题，返回首页时整页切换并保留表 / 里世界状态 --><header class="site-exit"><a href="/" aria-label="返回博客首页" data-astro-reload>Mofan</a></header><!-- 文末独立门印区（不压文字） --><section class="sigil-only" aria-label="门扉印记"><img class="sigil-img" src="/images/212/sigil-gateway.webp" alt="" width="800" height="800" decoding="async"></section></div></main><!-- 返回首页时替换当前历史项，避免浏览器后退回到 /212/ --><script>
+      (() => {
+        const exit = document.querySelector(".site-exit a");
+        if (!exit) return;
+        exit.addEventListener("click", event => {
+          if (
+            event.defaultPrevented ||
+            event.button !== 0 ||
+            event.metaKey ||
+            event.ctrlKey ||
+            event.shiftKey ||
+            event.altKey
+          )
+            return;
+          event.preventDefault();
+          location.replace("/");
+        });
+      })();
+    </script><div hidden aria-hidden="true" style="display: none !important;"><span id="busuanzi_value_page_pv"></span></div><!-- 主站同款不蒜子；只隐藏数值节点，不使用 container ID，避免脚本改写 display。 --><script id="busuanzi-script" async defer src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script><script>
+      Object.defineProperty(window, "pv", {
+        configurable: true,
+        get() {
+          const val = document
+            .getElementById("busuanzi_value_page_pv")
+            ?.textContent?.trim();
+          return val || "加载中或已被拦截";
+        },
+      });
+    </script></body></html>
